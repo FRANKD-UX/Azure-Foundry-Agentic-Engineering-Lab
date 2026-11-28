@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+*.log
+opencode.json
+opencode.jsonc
+.azure/
+node_modules/
+.DS_Store
